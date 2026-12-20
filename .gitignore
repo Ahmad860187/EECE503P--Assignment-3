@@ -1,6 +1,13 @@
 .env
+.venv/
+venv/
 logs/
 __pycache__/
+*.pyc
 .ipynb_checkpoints/
 *.lnk
 .gradio/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
