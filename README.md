@@ -3,7 +3,8 @@
 Noor is a website chat assistant for Clean Break, a small Beirut business concept that handles the practical side of a
 breakup (moving out, swapping belongings, storage). It answers from the business documents only, records
 leads and unanswered questions through tool calls, and reviews its own draft before replying.
-EECE 503P/798S (AUB), Assignment 3, October 2026.
+
+This is the first of three Clean Break projects. The next two are a [ReAct agent](https://github.com/Ahmad860187/clean-break-react-agent) and an [MCP server](https://github.com/Ahmad860187/clean-break-mcp-server).
 
 ## How it works
 
